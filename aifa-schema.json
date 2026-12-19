@@ -1,0 +1,10 @@
+{
+  "encoding": "utf-8-sig",
+  "delimiter": ";",
+  "expected_headers": ["CODICE_AIC", "COD_FARMACO", "COD_CONFEZIONE", "DENOMINAZIONE", "DESCRIZIONE", "CODICE_DITTA", "RAGIONE_SOCIALE", "STATO_AMMINISTRATIVO", "TIPO_PROCEDURA", "FORMA", "CODICE_ATC", "PA_ASSOCIATI", "FORNITURA", "LINK_FI", "LINK_RCP"],
+  "columns": {"aic":"CODICE_AIC", "brand":"DENOMINAZIONE", "description":"DESCRIZIONE", "active":"PA_ASSOCIATI", "status":"STATO_AMMINISTRATIVO", "procedure":"TIPO_PROCEDURA"},
+  "include_status":["Autorizzata"],
+  "known_status":["Autorizzata","Sospesa"],
+  "exclude_procedure":["Omeopatico"],
+  "known_procedure":["Omeopatico","Procedura Mutuo riconoscimento o Decentrata","Procedura Nazionale","Procedura Centralizzata","Importazione Parallela","Registrazione Nazionale","Registrazione Mutuo Riconoscimento",""]
+}
