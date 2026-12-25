@@ -3,15 +3,15 @@
   "excluded_rows": 74347,
   "count": 85488,
   "added": 0,
-  "removed": 12,
-  "source_last_modified": "Thu, 24 Dec 2026 00:02:03 GMT",
-  "source_sha256": "ae44a25d46d6d5b0f50140e31f260b68c01ffb7243def3d1e76e5e2ee45addee",
+  "removed": 0,
+  "source_last_modified": "Fri, 25 Dec 2026 00:02:06 GMT",
+  "source_sha256": "3a21e40d06f2b2e9fe7591431f1eb7b75207f2155e4ea02a06aaf7461aba9048",
   "file": "catalog.json.gz",
-  "sha256": "978052b6f5bb34922a4ff2890b42c31ada9855a9534ca51300b890e10b2992b8",
+  "sha256": "3416d41494d76e1d80e7b7af97224e71418b0e89ebcdb268dbe336cfc4fde552",
   "schema": 1,
   "country": "IT",
   "authority": "AIFA",
   "source": "https://drive.aifa.gov.it/farmaci/confezioni_fornitura.csv",
   "attribution": "Agenzia Italiana del Farmaco (AIFA), Open Data, CC BY 4.0",
-  "checked_at": "2026-12-24T12:28:11.500811+00:00"
+  "checked_at": "2026-12-25T12:13:58.476009+00:00"
 }
